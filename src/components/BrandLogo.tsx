@@ -20,7 +20,7 @@ const BRAND_LOGOS: Record<
     alt: 'Greenply Industries Limited',
   },
   centuryply: {
-    src: '/assets/brands/centuryply.png',
+    src: '/assets/brands/centuryply-logo.png?v=2',
     alt: 'CenturyPly',
   },
   asianpaints: {
